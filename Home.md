@@ -32,6 +32,21 @@ This wiki documents the complete design and development process for our DECO3500
 
 ---
 
+---
+
+## 🤖 AI Acknowledgment
+
+We acknowledge that **ChatGPT (GPT-5)** was used to support parts of this project for:
+- Grammar and readability checks  
+- Formatting of text for the GitHub Wiki  
+- Structuring Markdown content for documentation consistency  
+
+All project ideas, research content, and design decisions were developed and verified by the **WeTried** team.  
+All AI-assisted outputs were reviewed, edited, and approved by the team to ensure accuracy, originality, and academic integrity.
+
+---
+
+
 📅 **Course:** DECO3500 – Social and Mobile Computing  
 🗓️ **Semester:** 2, 2025  
 🏫 **University of Queensland**
