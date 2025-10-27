@@ -32,8 +32,6 @@ This wiki documents the complete design and development process for our DECO3500
 
 ---
 
----
-
 ## 🤖 AI Acknowledgment
 
 We acknowledge that **ChatGPT (GPT-5)** was used to support parts of this project for:
