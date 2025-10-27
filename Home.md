@@ -7,10 +7,9 @@ This wiki documents the complete design and development process for our DECO3500
 
 ## 📘 Project Documentation
 
-- [Design Process Overview](https://github.com/yourusername/yourrepo/wiki/Design-Process-Overview)  
+- [Design Process Overview](https://github.com/k-barathithasan/DECO3500_WeTried/wiki/Design-Process)  
 - [Ethical Considerations](https://github.com/yourusername/yourrepo/wiki/Ethical-Considerations)  
-- [Stand-up 1 (Week 8)](https://github.com/yourusername/yourrepo/wiki/Stand-up-1-(Week-8))  
-- [Stand-up 2 (Week 10)](https://github.com/yourusername/yourrepo/wiki/Stand-up-2-(Week-10))  
+- [Stand-up 1 (Week 8)](https://github.com/yourusername/yourrepo/wiki/Stand-up-1-(Week-8))    
 - [Promotional Material](https://github.com/yourusername/yourrepo/wiki/Promotional-Material)  
 
 ---
