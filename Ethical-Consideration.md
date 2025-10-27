@@ -44,9 +44,7 @@ FairFrame addresses this by implementing **transparent community rules**, **repo
 To reduce ethical risks, FairFrame adopts a few simple but effective design strategies:
 
 - **Privacy protection:** All user profiles display only minimal information to safeguard identity (Nissenbaum, 2010).  
-- **Limited data collection:** User interactions are anonymised and not stored beyond active sessions.  
-- **Respect prompts:** Before posting feedback, users receive short reminders to stay kind and inclusive (Bardzell, 2010).  
-- **Community moderation:** A reporting feature allows users to flag biased or harmful comments.  
+- **Limited data collection:** User interactions are anonymised and not stored beyond active sessions.   
 - **Constructive feedback design:** Visual and textual cues guide users to provide balanced and reflective input.  
 
 Together, these approaches promote **responsible participation** and maintain **emotional safety** while supporting creativity and open dialogue (Loke & Matthews, 2020; Shilton, 2018).
