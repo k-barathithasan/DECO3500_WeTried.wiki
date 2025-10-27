@@ -1,4 +1,4 @@
-# 🗓️ Stand-up Presentation Document – Week 10
+# 🗓️ Stand-up Presentation Document 
 
 ## 🎯 Sprint Focus
 
