@@ -15,7 +15,7 @@ It encourages fair representation through **community discussions**, **annotatio
 ## 🧩 Quick Links
 
 - [Design Process](https://github.com/k-barathithasan/DECO3500_WeTried/wiki/Design-Process)  
-- [Ethical Considerations](https://github.com/k-barathithasan/DECO3500_WeTried/wiki/Ethical-Considerations)  
+- [Ethical Considerations](https://github.com/k-barathithasan/DECO3500_WeTried/wiki/Ethical-Consideration)  
 - [Stand-up Reports](https://github.com/k-barathithasan/DECO3500_WeTried/wiki/StandUp-Presentation-Document)  
 
 ---
