@@ -123,4 +123,5 @@ Wells, R., Patel, A., & Ahmed, S. (2024). *Bystander normalization and toxicity 
 
 ---
 
-📎 *You can [download the full PDF version here](link-to-your-uploaded-PDF) if needed.*
+📎 *You can [download the full PDF version here]
+[FAIRFRAME.DESIGN.PROCESS.pdf](https://github.com/user-attachments/files/23154396/FAIRFRAME.DESIGN.PROCESS.pdf)
