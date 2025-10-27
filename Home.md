@@ -10,14 +10,14 @@ This wiki documents the complete design and development process for our DECO3500
 - [Design Process Overview](https://github.com/k-barathithasan/DECO3500_WeTried/wiki/Design-Process)  
 - [Ethical Considerations](https://github.com/yourusername/yourrepo/wiki/Ethical-Considerations)  
 - [Stand-up 1 (Week 8)](https://github.com/yourusername/yourrepo/wiki/Stand-up-1-(Week-8))    
-- [Promotional Material](https://github.com/yourusername/yourrepo/wiki/Promotional-Material)  
+- [Promotional Material](https://github.com/k-barathithasan/DECO3500_WeTried/tree/main/Promotional%20Material%20and%20Posters)  
 
 ---
 
 ## 🧩 Prototype Access
 
-- [Prototype on Google Drive](https://drive.google.com/your-prototype-link)  
-- [A2 Poster (PDF)](https://drive.google.com/your-poster-link)  
+- [Prototype](https://github.com/k-barathithasan/DECO3500_WeTried/tree/main/All%20Prototype)  
+- [Poster](https://github.com/k-barathithasan/DECO3500_WeTried/tree/main/Promotional%20Material%20and%20Posters)  
 
 ---
 
